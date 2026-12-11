@@ -19,6 +19,8 @@ from aiogram.types import (
 
 import config
 from config import ADMIN_IDS, BOT_TOKEN, validate_config
+from keep_alive import keep_alive
+keep_alive()
 from database import (
     get_all_teams,
     get_team_count,
